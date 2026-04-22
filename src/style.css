@@ -1,0 +1,43 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    padding:20px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #374;
+    color:#ffb;
+}
+.cards {
+    display: flex;
+    flex-direction:row ;
+    flex-wrap: wrap;
+    gap:20px;
+    margin: 20px auto;
+    justify-content: center;
+    align-items: center;
+}
+.cardBtn {
+    display: block;
+    width: 240px;
+    height: 260px;
+    padding:auto;
+}
+.cardBtn img {
+    width: 200px;
+    height: 200px;
+}
+.footer {
+    margin-top: 40px;
+    background-color: #374;
+    color:#fcb;
+    height: 80px;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 22px;
+}
