@@ -15,9 +15,10 @@ A dynamic memory-testing game built with **React**. The objective is to click on
 * **API Assets:** High-quality imagery sourced from the PokeAPI sprites repository.
 
 ## 💻 Installation & Setup
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Run locally: `npm run dev`
+1. **Clone the repository**
+2. **Install dependencies:** `npm install`
+3. **Start the development server:** `npm run dev`
+4. **Open in browser:** `http://localhost:5173` (standard Vite port)
 
 ## 📝 Learning Outcomes
 This project was part of a self-directed learning path through **The Odin Project**. I strengthened my understanding of React's "lifting state up" pattern and the importance of immutability when updating arrays and objects in state.
